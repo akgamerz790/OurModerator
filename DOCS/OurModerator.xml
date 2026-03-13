@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>OurModerator</name>
+    </assembly>
+    <members>
+        <member name="M:OurModerator.OurModeratorMain.StartBot(Discord.WebSocket.DiscordSocketClient)">
+            <summary>
+            Initializes logging, logs the bot into Discord, and starts the connection.
+            The method keeps the application running indefinitely once the bot is online.
+            </summary>
+            <param name="_BOT_CLIENT">
+            The initialized <see cref="T:Discord.WebSocket.DiscordSocketClient"/> instance used to connect and interact with Discord.
+            </param>
+            <returns>
+            A task that represents the asynchronous startup process. The task never completes
+            because the method waits indefinitely to keep the bot running.
+            </returns>
+        </member>
+    </members>
+</doc>

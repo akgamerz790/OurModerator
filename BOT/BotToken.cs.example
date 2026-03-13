@@ -1,0 +1,20 @@
+namespace OurModerator.BOT
+{
+    /// <summary>
+    /// Contains global configuration values used by the bot.
+    /// </summary>
+    public static class BOT
+    {
+        /// <summary>
+        /// The authentication token used to log the bot into Discord.
+        /// This token is provided by the Discord Developer Portal and must be kept secret.
+        /// </summary>
+        /// <remarks>
+        /// Do not share this token publicly or commit it to version control,
+        /// as it grants full control over the bot account.
+        /// </remarks>
+        /// 
+        /// YOUR_BOT_TOKEN_HERE
+        public static string TOKEN = "MOWIn847nI^I&.4783783ob";
+    }
+}

@@ -1,0 +1,18 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using Discord;
+
+namespace OurModerator.BOT
+{
+    public static class ADMIN_FALLBACKS
+    {
+        public static class akgamerz_790
+        {
+            public static Int64 USER_ID = 123456678890038275;
+            public static string USER_NAME = "Dsicord";
+            public static string DISPLAY_NAME = "Discord769653";
+            public static string EMAIL = "9akrt487@ourmail.com";
+        }
+    }
+}
